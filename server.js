@@ -5,6 +5,10 @@ const app = express()
 app.get("/",(req,res)=>{
     res.send("home api")
 })
+
+app.get("/health",(req,res)=>{
+    res.send("server api")
+})
 app.listen(3000,"0.0.0.0",()=>{
     console.log("server started")
 })
