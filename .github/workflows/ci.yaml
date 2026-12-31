@@ -99,7 +99,7 @@ jobs:
           AWS_ACCOUNT_ID: "674199615213"
           IMAGE_TAG: ${{ github.sha }}
         run: |
-          IMAGE_URI="${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/node-app:${IMAGE_TAG}"
+          IMAGE_URI="${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/node-ci-cd:${IMAGE_TAG}"
 
           COMMANDS=$(jq -n \
             --arg image "$IMAGE_URI" \
